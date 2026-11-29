@@ -1,6 +1,18 @@
-# RevertFolderPlugin
+# Revert Folder Plugin
 
-A [Frosty Editor (J-Lyt's Dragon Age Veilguard branch)](https://github.com/J-Lyt/FrostyToolsuite) plugin for reverting a whole folder and all of it's subfolders. Works for 1.0.7.0 and probably higher.
+This plugin adds `Frosty Revert Folder Plugin` to [Frosty Editor 1.0.6.3](https://github.com/CadeEvs/FrostyToolsuite), backported from Frosty Editor 1.0.7 with the help of AI.
+
+The plugin was compiled by GitHub Actions. I have reviewed its codes myself and tested it on my own PC.
+
+### Source:
+
+* Aignistar
+
+https://github.com/Aignistar/FrostyRevertFolderPlugin
+
+---
+
+A Frosty Editor (J-Lyt's Dragon Age Veilguard branch) plugin for reverting a whole folder and all of it's subfolders. Works for 1.0.7.0 and probably higher.
 
 ## Features
 
@@ -13,7 +25,7 @@ A [Frosty Editor (J-Lyt's Dragon Age Veilguard branch)](https://github.com/J-Lyt
 
 ## Installation
 
-Download the plugin from [latest release](https://github.com/Aignistar/FrostyRevertFolderPlugin/releases/latest) and copy the RevertFolderPlugin.dll to Frosty Editor\Plugins.
+Download the plugin from latest release and copy the RevertFolderPlugin.dll to Frosty Editor\Plugins.
 
 ## Compiling
 
