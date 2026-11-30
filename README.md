@@ -4,7 +4,9 @@ This plugin adds `Frosty Revert Folder Plugin` to [Frosty Editor 1.0.6.3](https:
 
 The plugin was compiled by GitHub Actions. I have reviewed its codes myself and tested it on my own PC.
 
-**Source**
+---
+
+**Source/Credits**
 
 * Aignistar
 
